@@ -1,0 +1,124 @@
+
+.header {
+  height: 76px;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 0 30px;
+  border-bottom: 1px solid var(--color-border);
+  background: #1D1A24;
+  z-index: 20;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  white-space: nowrap;
+}
+
+.header-logo-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary);
+  border-radius: 11px;
+  color: white;
+}
+
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 320px;
+  color: var(--color-muted);
+  background: var(--color-surface);
+  padding: 12px 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+.header-search input {
+  width: 100%;
+  color: var(--color-text);
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.header-search input::placeholder {
+  color: var(--color-muted);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.header-notification,
+.header-profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: var(--color-muted);
+  background: transparent;
+  border: none;
+}
+
+.header-notification:hover,
+.header-profile:hover {
+  color: var(--color-primary-light);
+}
+
+.notification-dot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-danger);
+}
+
+.header-divider {
+  height: 28px;
+  width: 1px;
+  background: var(--color-border);
+}
+
+.header-profile {
+  gap: 9px;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 15px;
+    gap: 12px;
+  }
+
+  .header-brand {
+    font-size: 17px;
+  }
+
+  .header-search {
+    width: auto;
+    flex: 1;
+  }
+
+  .header-profile span,
+  .header-divider {
+    display: none;
+  }
+}

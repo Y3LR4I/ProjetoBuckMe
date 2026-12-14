@@ -1,0 +1,79 @@
+
+.balance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.balance-card {
+  padding: 23px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 15px;
+  transition: 0.2s ease;
+}
+
+.balance-card:hover {
+  transform: translateY(-3px);
+  border-color: #51405F;
+}
+
+.balance-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.balance-icon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(130, 10, 209, 0.15);
+  color: var(--color-primary-light);
+  border-radius: 11px;
+}
+
+.balance-card h2 {
+  margin-top: 23px;
+  font-size: clamp(19px, 2vw, 25px);
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.balance-card p {
+  margin-top: 9px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.balance-current {
+  background: linear-gradient(
+    135deg,
+    #342044,
+    #241B30
+  );
+  border-color: rgba(130, 10, 209, 0.4);
+}
+
+.balance-current .balance-icon {
+  background: var(--color-primary);
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .balance-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .balance-grid {
+    grid-template-columns: 1fr;
+  }
+}
