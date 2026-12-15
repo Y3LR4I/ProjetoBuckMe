@@ -1,17 +1,25 @@
-
 .header {
   height: 76px;
-  width: 100%;
-  position: relative;
+  width: calc(100% - 28px);
+
+  position: fixed;
+  top: 14px;
+  left: 14px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  padding: 0 30px;
-  border-bottom: 1px solid var(--color-border);
+
+  padding: 0 25px;
+
   background: #1D1A24;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+
   z-index: 20;
 }
+
 
 .header-brand {
   display: flex;

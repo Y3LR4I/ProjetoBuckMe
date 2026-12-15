@@ -1,12 +1,16 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
   font-family: 'Inter', sans-serif;
   color: #F5F3F7;
-  background: #17151D;
+  background: linear-gradient(145deg,
+      var(--color-background-1) 0%,
+      var(--color-background-2) 45%,
+      var(--color-background-3) 100%);
 
-  --color-background: #c7afd8;
+  --color-background-1: #9843d4;
+  --color-background-2: #c4b1d1;
+  --color-background-3: #c7afd8;
   --color-surface: #211E29;
   --color-surface-hover: #2B2635;
   --color-primary: #820AD1;
@@ -56,18 +60,18 @@ a {
 }
 
 .main-content {
-  min-height: calc(100vh - 76px);
+  min-height: 100vh;
   margin-left: 104px;
+  padding-top: 90px;
   transition: margin-left 0.3s ease;
 }
 
-.sidebar:hover ~ .main-content {
+.sidebar:hover~.main-content {
   margin-left: 278px;
   transition-delay: 5s;
 }
 
-
-.sidebar:hover ~ .main-content {
+.sidebar:hover~.main-content {
   margin-left: 250px;
 }
 
@@ -142,4 +146,3 @@ a {
     flex-direction: column;
   }
 }
-

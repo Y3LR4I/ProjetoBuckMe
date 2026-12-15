@@ -1,8 +1,8 @@
 .sidebar {
   width: 76px;
-  height: calc(100vh - 110px);
+  height: calc(100vh - 120px);
   position: fixed;
-  top: 94px;
+  top: 104px;
   left: 14px;
 
   display: flex;
