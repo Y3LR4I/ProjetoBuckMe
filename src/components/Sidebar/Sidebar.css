@@ -9,7 +9,7 @@
   flex-direction: column;
   padding: 22px 10px;
 
-  background: #1D1A24;
+  background: var(--color-menus);
   border: 1px solid var(--color-border);
   border-radius: 18px;
 
@@ -21,7 +21,7 @@
 
 .sidebar:hover {
   width: 250px;
-  transition-delay: 5s;
+  transition-delay: 2s;
 }
 
 .sidebar-navigation {
@@ -67,8 +67,8 @@
   visibility: visible;
 
   transition:
-    opacity 0.2s ease 5s,
-    visibility 0s linear 5s;
+    opacity 0.2s ease 2s,
+    visibility 0s linear 2s;
 }
 
 .sidebar-item:hover {

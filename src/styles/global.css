@@ -16,10 +16,11 @@
   --color-primary: #820AD1;
   --color-primary-light: #A64DE6;
   --color-text: #F5F3F7;
-  --color-muted: #A39BAF;
+  --color-muted: #ffffff;
   --color-success: #35C98A;
   --color-danger: #F16B79;
   --color-border: #332E3B;
+  --color-menus: #5d38ad;
 }
 
 * {
@@ -66,17 +67,13 @@ a {
   transition: margin-left 0.3s ease;
 }
 
-.sidebar:hover~.main-content {
-  margin-left: 278px;
-  transition-delay: 5s;
-}
-
-.sidebar:hover~.main-content {
-  margin-left: 250px;
+.sidebar:hover ~ .main-content {
+  margin-left: 284px;
+  transition-delay: 2s;
 }
 
 .dashboard-content {
-  padding: 40px 45px;
+  padding: 40px 20px 20px;
 }
 
 .main-content h1 {
